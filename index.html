@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="description" content="S Agent downloads, release files and SHA-256 checksums." />
+    <title>S Agent · Downloads</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        color: #182532;
+        background: #f5f4f0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 56px 20px;
+      }
+      main {
+        width: min(100%, 760px);
+        margin: 0 auto;
+      }
+      header {
+        margin-bottom: 32px;
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2.4rem, 8vw, 3.75rem);
+        line-height: 1.05;
+        letter-spacing: -0.055em;
+        font-weight: 650;
+      }
+      .release {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        color: #52616d;
+        font-size: 0.875rem;
+      }
+      .version {
+        color: #fff;
+        background: #203b50;
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-weight: 600;
+      }
+      h2 {
+        margin: 0 0 14px;
+        font-size: 1rem;
+        font-weight: 600;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 12px;
+      }
+      .asset {
+        min-width: 0;
+        padding: 22px 24px;
+        background: #fff;
+        border: 1px solid #dcdedb;
+        border-radius: 12px;
+      }
+      a {
+        display: inline-block;
+        max-width: 100%;
+        color: #183e5d;
+        text-decoration: none;
+        border-radius: 2px;
+      }
+      a:hover .filename {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      a:focus-visible {
+        outline: 3px solid #316a93;
+        outline-offset: 5px;
+      }
+      .label {
+        display: block;
+        margin-bottom: 5px;
+        font-size: 1rem;
+        font-weight: 650;
+      }
+      .filename {
+        display: block;
+        font-size: 0.875rem;
+        overflow-wrap: anywhere;
+      }
+      p {
+        margin: 12px 0 0;
+      }
+      .size {
+        color: #596571;
+        font-size: 0.75rem;
+      }
+      .checksum {
+        color: #596571;
+        font-size: 0.6875rem;
+        line-height: 1.7;
+      }
+      .checksum span {
+        display: block;
+        margin-bottom: 2px;
+        letter-spacing: 0.05em;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+      }
+      @media (max-width: 420px) {
+        body {
+          padding: 36px 16px;
+        }
+        .asset {
+          padding: 18px 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>S Agent</h1>
+        <div class="release">
+          <span class="version">v0.7.9</span
+          ><span>Released <time datetime="2026-11-14T19:59:02Z">2026-11-14</time></span>
+        </div>
+      </header>
+      <h2>Downloads</h2>
+      <ul>
+                <li class="asset">
+          <a href="https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.7.9/sagent-0.7.9-arm64.dmg">
+            <span class="label">macOS · Apple Silicon · DMG</span>
+            <span class="filename">sagent-0.7.9-arm64.dmg</span>
+          </a>
+          <p class="size">355.65 MiB · 372,921,273 bytes</p>
+          <p class="checksum"><span>SHA-256</span> <code>293ec28ee1035383294585d008e587f8e99075d665bf51d76ef496b8d3300855</code></p>
+        </li>
+        <li class="asset">
+          <a href="https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.7.9/sagent-0.7.9-arm64.zip">
+            <span class="label">macOS · Apple Silicon · ZIP</span>
+            <span class="filename">sagent-0.7.9-arm64.zip</span>
+          </a>
+          <p class="size">356.18 MiB · 373,479,826 bytes</p>
+          <p class="checksum"><span>SHA-256</span> <code>8c74153fb3900892dcae2b07d189bb6c820e44b4b565efaa5baab5e214eb78bb</code></p>
+        </li>
+        <li class="asset">
+          <a href="https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.7.9/artifact-mac-arm64.provenance.json">
+            <span class="label">Provenance record</span>
+            <span class="filename">artifact-mac-arm64.provenance.json</span>
+          </a>
+          <p class="size">0.00 MiB · 1,514 bytes</p>
+          <p class="checksum"><span>SHA-256</span> <code>6c47308650a0a4451d0bad129e30837d8169adf94c9a7d7afa6da8d5e2161347</code></p>
+        </li>
+        <li class="asset">
+          <a href="https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.7.9/latest-mac.yml">
+            <span class="label">Update manifest</span>
+            <span class="filename">latest-mac.yml</span>
+          </a>
+          <p class="size">0.00 MiB · 494 bytes</p>
+          <p class="checksum"><span>SHA-256</span> <code>e010b8b146f8c30055317656053d7d349ad97d7f54979be1ac938aed30da6047</code></p>
+        </li>
+        <li class="asset">
+          <a href="https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.7.9/sagent-mac.yml">
+            <span class="label">Update manifest</span>
+            <span class="filename">sagent-mac.yml</span>
+          </a>
+          <p class="size">0.00 MiB · 494 bytes</p>
+          <p class="checksum"><span>SHA-256</span> <code>e010b8b146f8c30055317656053d7d349ad97d7f54979be1ac938aed30da6047</code></p>
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
