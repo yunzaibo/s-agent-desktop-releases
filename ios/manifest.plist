@@ -11,7 +11,7 @@
           <key>kind</key>
           <string>software-package</string>
           <key>url</key>
-          <string>https://sagent.morewater.top/ios/Sagent-0.1.0-build1-dev.ipa</string>
+          <string>https://sagent.morewater.top/ios/Sagent-0.2.0-build2-dev.ipa</string>
         </dict>
       </array>
       <key>metadata</key>
@@ -19,7 +19,7 @@
         <key>bundle-identifier</key>
         <string>top.morewater.sagent.ios</string>
         <key>bundle-version</key>
-        <string>1</string>
+        <string>2</string>
         <key>kind</key>
         <string>software</string>
         <key>title</key>
