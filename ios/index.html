@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sagent iOS 0.1.0 安装</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; margin: 0; padding: 28px 20px; color: #111; background: #f7f7f8; line-height: 1.6; }
+    main { max-width: 560px; margin: 0 auto; }
+    h1 { font-size: 26px; margin: 0 0 8px; }
+    p { margin: 10px 0; }
+    .card { background: #fff; border: 1px solid #ddd; border-radius: 14px; padding: 20px; margin: 18px 0; }
+    a.install { display: block; text-align: center; background: #111; color: #fff; text-decoration: none; font-size: 19px; font-weight: 600; border-radius: 12px; padding: 15px 18px; }
+    code { font-size: 12px; word-break: break-all; color: #555; }
+    ol { padding-left: 22px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Sagent iOS 0.1.0 (build 1)</h1>
+  <p>开发签名版，供已登记设备直接安装，不需要 App Store 或 TestFlight。</p>
+  <div class="card">
+    <a class="install" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fsagent.morewater.top%2Fios%2Fmanifest.plist">安装 Sagent</a>
+    <p>请用 iPhone 的 Safari 打开本页，然后点上面的按钮。</p>
+  </div>
+  <h2>安装后</h2>
+  <ol>
+    <li>回到主屏幕，点击 Sagent 图标。</li>
+    <li>若提示“未受信任的开发者”，打开 设置 → 通用 → VPN 与设备管理，信任 “Apple Development: feng yang”。</li>
+    <li>iOS 16 及以上若提示需要开发者模式，打开 设置 → 隐私与安全性 → 开发者模式，重启后开启。</li>
+    <li>手机需要是本开发签名配置中已登记的设备（最多 3 台）；如果安装时提示无法安装，请把该 iPhone 连到 Mac 上用 Xcode 重新签名或先登记设备 UDID。</li>
+  </ol>
+  <p>包名：<code>top.morewater.sagent.ios</code><br>构建：0.1.0 (build 1)<br>SHA-256：<code>8920191dbfb596ddb287a60bcb822e2bfd96e0f59fbde5e7e6c071dbc7113bc5</code></p>
+</main>
+</body>
+</html>
