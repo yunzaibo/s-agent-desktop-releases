@@ -1,85 +1,85 @@
 {
-  "tag_name": "v0.8.9",
-  "published_at": "2026-12-29T22:04:29Z",
-  "html_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/tag/v0.8.9",
+  "tag_name": "v0.8.10",
+  "published_at": "2026-12-30T15:57:55Z",
+  "html_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/tag/v0.8.10",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
       "name": "artifact-mac-arm64.provenance.json",
-      "size": 1513,
-      "digest": "sha256:2e6de6e9ff24a5c3ba0e231188c2ae904f37818499c57c80a9da6a2ebe360cd9",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/artifact-mac-arm64.provenance.json",
+      "size": 1517,
+      "digest": "sha256:74273f6b6a6d701ff93877e1fcfc128efd81f3f9a495658064f5daecac1cec2e",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/artifact-mac-arm64.provenance.json",
       "state": "uploaded"
     },
     {
       "name": "artifact-mac-x64.provenance.json",
-      "size": 1513,
-      "digest": "sha256:f5d2a8f107d276a5a58de38c6418bbe7cec8cdcd206fb444a4e7d36fda1c3dcd",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/artifact-mac-x64.provenance.json",
+      "size": 1517,
+      "digest": "sha256:15fea346fab7f0059f9370c0d0fd6f4f75cccffcce52c4bfe835bb4cce9c8ecd",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/artifact-mac-x64.provenance.json",
       "state": "uploaded"
     },
     {
       "name": "latest-mac-x64.yml",
-      "size": 364,
-      "digest": "sha256:56ed7292b6e68f12be506e85d1615945538e182e4bb7b5cd109fc781dbba4987",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/latest-mac-x64.yml",
+      "size": 367,
+      "digest": "sha256:fec6838e55795f8ca3d4f5a4b5e967c3d4b7cc3f76ca6215ffff9782b794920d",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/latest-mac-x64.yml",
       "state": "uploaded"
     },
     {
       "name": "latest-mac.yml",
-      "size": 670,
-      "digest": "sha256:94878b9234f79ad3bfbd6495953c7f2c54802025a1d27a98c3a63b440a305163",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/latest-mac.yml",
+      "size": 675,
+      "digest": "sha256:77942b70136aad47e7666879c2470489b77824de1903778e41568004e082e2f1",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/latest-mac.yml",
       "state": "uploaded"
     },
     {
       "name": "release-provenance.json",
-      "size": 6194,
-      "digest": "sha256:0c54f3da13f9824f032bddc89636ab6847111406924cef5cf8928d2de624c829",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/release-provenance.json",
+      "size": 13964,
+      "digest": "sha256:936ddb4a605bf16807191f7802aba3e2c3c26d9ffd56c131c45d4ae10ca7c925",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/release-provenance.json",
       "state": "uploaded"
     },
     {
-      "name": "sagent-0.8.9-arm64.dmg",
-      "size": 370416598,
-      "digest": "sha256:c37685b0fa8928bf985190cada8df0dce880db0314a5412bf85b9093aeac867e",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/sagent-0.8.9-arm64.dmg",
+      "name": "sagent-0.8.10-arm64.dmg",
+      "size": 370439372,
+      "digest": "sha256:e060f4cf0500a7a76753f5ae99ec66d0d969d34d80c0e64a70b0369b92573033",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/sagent-0.8.10-arm64.dmg",
       "state": "uploaded"
     },
     {
-      "name": "sagent-0.8.9-arm64.zip",
-      "size": 369433669,
-      "digest": "sha256:b48b62f56cb86e0e8fd49d36d41c37643612b0f51657e6f34264f0c6549b8057",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/sagent-0.8.9-arm64.zip",
+      "name": "sagent-0.8.10-arm64.zip",
+      "size": 369469641,
+      "digest": "sha256:95b6d175b2419a2af03846d1d849e67d6245713a0c157d51e4b2d4cc747d1666",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/sagent-0.8.10-arm64.zip",
       "state": "uploaded"
     },
     {
-      "name": "sagent-0.8.9-x64.dmg",
-      "size": 385962705,
-      "digest": "sha256:1f21ee98902b9fe30f6ccb51b187e829fa5b3b9d68beb6eabcc14aa802797058",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/sagent-0.8.9-x64.dmg",
+      "name": "sagent-0.8.10-x64.dmg",
+      "size": 386019515,
+      "digest": "sha256:c179782fc0fa5e5e2ebafcda8685ec8ab38d6dac187473bc61dd71876cddfca1",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/sagent-0.8.10-x64.dmg",
       "state": "uploaded"
     },
     {
-      "name": "sagent-0.8.9-x64.zip",
-      "size": 385356849,
-      "digest": "sha256:b7e1a5241948db01d9c7aa55eacf9efb03124271492b68cd7ada48d84a52a41c",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/sagent-0.8.9-x64.zip",
+      "name": "sagent-0.8.10-x64.zip",
+      "size": 385396121,
+      "digest": "sha256:6299df82373fc995ef859d22233ee12e676c226e3bfc6ef2b54c96f5de1a5d28",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/sagent-0.8.10-x64.zip",
       "state": "uploaded"
     },
     {
       "name": "sagent-mac.yml",
-      "size": 670,
-      "digest": "sha256:94878b9234f79ad3bfbd6495953c7f2c54802025a1d27a98c3a63b440a305163",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/sagent-mac.yml",
+      "size": 675,
+      "digest": "sha256:77942b70136aad47e7666879c2470489b77824de1903778e41568004e082e2f1",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/sagent-mac.yml",
       "state": "uploaded"
     },
     {
       "name": "SHA256SUMS.txt",
-      "size": 889,
-      "digest": "sha256:9f4835d74a9cadbdb278bde44937c7047d7e85ecf04d124e951dcd8f33bb89f3",
-      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.9/SHA256SUMS.txt",
+      "size": 893,
+      "digest": "sha256:559a2af9d2dcab9d2f949e130aa268261404108395cb0ccbb02ca4ae928ab777",
+      "browser_download_url": "https://github.com/yunzaibo/s-agent-desktop-releases/releases/download/v0.8.10/SHA256SUMS.txt",
       "state": "uploaded"
     }
   ]
